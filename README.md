@@ -5,7 +5,7 @@
 
 # Hello World, I'm Aaditya 👋 - aka **Crazy Coder**
 
-### I'm a Student, Developer, HAcker!! 🖐️
+### I'm a Student and a Developer!! 🖐️
 
 <img src="ezgif-8dc93f37d7ac95.gif" align="right" alt="GIF" width="300" height="auto" />
 
@@ -96,7 +96,7 @@ Feel free to visit and comment here <a href="https://sundaystack.odoo.com/">Clic
 <p align="center">
   
 <a href="#" align="right">
-  <img href="#" width="465" align="center" src="https://github-readme-stats.vercel.app/api?username=aadityapyarla1983024&show_icons=true&theme=gruvbox_light" />
+  <img href="#" width="465" align="center" src="https://github-readme-stats.vercel.app/api?username=parallaxx-dev&show_icons=true&theme=gruvbox_light" />
 </a>
 &nbsp;
 &nbsp;
@@ -107,7 +107,7 @@ Feel free to visit and comment here <a href="https://sundaystack.odoo.com/">Clic
 
 
 <a href="#">
-  <img href="#" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadityapyarla1983024&langs_count=8&layout=compact&theme=gruvbox_light" />
+  <img href="#" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parallaxx-dev&langs_count=8&layout=compact&theme=gruvbox_light" />
 </a>
 </p>
 
