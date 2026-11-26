@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Logos of Python, Java, C++, JavaScript, TypeScript, HTML, CSS, React, Next.js, Node.js, Express, Django, MySQL, Git, GitHub, npm, VS Code, Neovim, Docker, Kubernetes, AWS, Linux and Kali Linux above a contribution grid that spells Aaditya" />
+  <img src="banner.svg" width="100%" alt="Logos of Python, Java, C++, JavaScript, TypeScript, HTML, CSS, React, Next.js, Node.js, Express, Django, MySQL, Git, GitHub, npm, VS Code, Neovim, Docker, Kubernetes, AWS, Linux and Kali Linux above a contribution grid that spells Aaditya" />
 </p>
 
 # Hello World, I'm Aaditya 👋 - aka **Crazy Coder**
