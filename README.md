@@ -1,134 +1,77 @@
-
-
-
-
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Logos of Python, Java, C++, JavaScript, TypeScript, HTML, CSS, React, Next.js, Node.js, Express, Django, MySQL, Git, GitHub, npm, VS Code, Neovim, Docker, Kubernetes, AWS, Linux and Kali Linux above a contribution grid that spells Aaditya" />
+</p>
 
 # Hello World, I'm Aaditya 👋 - aka **Crazy Coder**
 
-### I'm a Student and a Developer!! 🖐️
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=D79921&width=500&lines=Student+and+Developer;Learning+System+Design+and+Next.js;Cybersecurity+enthusiast" alt="Student and developer, learning System Design and Next.js, cybersecurity enthusiast" />
+</p>
 
-<img src="ezgif-8dc93f37d7ac95.gif" align="right" alt="GIF" width="300" height="auto" />
-
-
+<img src="ezgif-8dc93f37d7ac95.gif" align="right" alt="GIF" width="300" />
 
 - ✍ You can find my projects here
-- 🌱 I’m currently learning React, Node and MySQL
-- 👯 I’m looking to collaborate on a project 
-- 💬 Ask me about Java ...Anything
-- 😄 Pronouns: He/Him
+- 🌱 I’m currently learning end-to-end systems architecture, System Design and Next.js
+- 👯 I would love to collaborate on a project
+- 💬 Ask me about JavaScript... anything
 - ⚡ Fun fact: I speak 4 languages (English, Telugu, Hindi, Marathi)
-  
 
-### Let's have a talk, I'm kinda awesome:
-- Email me 👉 <a href="mailto:aaditya.pyarla@gmail.com">Send an enail</a>
-&nbsp;
-- Message me on Linkedin 👉 <a href="https://www.linkedin.com/in/aaditya-pyarla/">Send a message</a>
+### Let's have a talk, I'm very open:
 
+<p>
+  <a href="mailto:aaditya.pyarla@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="https://www.linkedin.com/in/aaditya-pyarla/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://x.com/aaditya_003"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
 
-
-
-
-
-
+<br clear="right" />
 
 ---
 
 ### Current Situation 😁
 
 ```plaintext
-Learning React, NodeJs and MySQL alongside building a personal project
-Too much excited to see it work 😎
+Learning System Design and Next.js along with grinding questions on Leetcode.
+I am also actively looking to work on new projects to strengthen my CV and GitHub.
 ```
 
-### Languages and Tools:
-[<img href="#" alt="Visual Studio Code" width="50" src="https://img.icons8.com/?size=50&id=40670&format=png" />][youtube]
-&nbsp;
-[<img href="#" alt="Visual Studio Code" width="50" src="https://raw.githubusercontent.com/isocpp/logos/master/cpp_logo.png" />][youtube]
-&nbsp;
-[<img href="#" alt="Visual Studio Code" width="50" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1024px-Visual_Studio_Code_1.35_icon.svg.png" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="Python" width="50" src="https://files.realpython.com/media/python-logo.8eb72ea6927b.png" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="Git" width="50" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/1200px-Git_icon.svg.png" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="MySql" width="50" src="https://pngimg.com/uploads/mysql/mysql_PNG23.png" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="Neovim" width="50" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Neovim-mark-flat.svg/1200px-Neovim-mark-flat.svg.png" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="django" width="50" src="https://www.kali.org/images/favicon-dark.png" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="django" width="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5_RuQtyX-zo9GoxrVJFcFZMU2nQvKrFMHhg&s" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="django" width="50" src="https://e7.pngegg.com/pngimages/452/495/png-clipart-react-javascript-angularjs-ionic-github-text-logo-thumbnail.png" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="django" width="50" src="https://nodejs.org/static/logos/nodejsHex.svg" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="django" width="50" src="https://expressjs.com/images/favicon.png" />][youtube]
-&nbsp;
-&nbsp;
-[<img href="#" alt="django" width="50" src="https://www.typescriptlang.org/favicon-32x32.png?v=8944a05a8b601855de116c8a56d3b3ae" />][youtube]
-&nbsp;
-[<img width="50" alt="image" src="https://github.com/user-attachments/assets/4bd8af7e-a702-46a4-b9b6-e85f92a174b0" />][youtube]
+### Languages and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,react,nextjs,nodejs,express,django,mysql,git,vscode,neovim,docker,kubernetes,aws,kali&perline=9" alt="C++, Java, Python, JavaScript, TypeScript, React, Next.js, Node.js, Express, Django, MySQL, Git, VS Code, Neovim, Docker, Kubernetes, AWS, Kali Linux" />
+</p>
 
 ---
 
 ### I am also a Cybersecurity enthusiast
 
 ```plaintext
-I am learning Networking and Operating Systems to
-ace at the core foundations of cybersecurity.
+I am learning security best practices and simple workflows
+for finding critical bugs, just a beginner though.
 ```
-<p>I have some blogs written by me that you might be interested in
-Feel free to visit and comment here <a href="https://sundaystack.odoo.com/">Click Here</a></p>
 
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=parallaxx-dev&theme=gruvbox_light" width="46%" alt="GitHub streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parallaxx-dev&theme=gruvbox&area=true&hide_border=true" width="52%" alt="Contribution graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parallaxx-dev/parallaxx-dev/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/parallaxx-dev/parallaxx-dev/output/snake.svg" width="100%" alt="Snake eating my contribution squares" />
+  </picture>
+</p>
 
 ---
 
 <p align="center">
-  
-<a href="#" align="right">
-  <img href="#" width="465" align="center" src="https://github-readme-stats.vercel.app/api?username=parallaxx-dev&show_icons=true&theme=gruvbox_light" />
-</a>
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-
-
-
-
-<a href="#">
-  <img href="#" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parallaxx-dev&langs_count=8&layout=compact&theme=gruvbox_light" />
-</a>
+  <i>Let's connect and chat! Open to anything under the sun.</i>
 </p>
-
-
-<br/>
-<br/>
 
 <p align="center">
-  <i>Let's connect and chat! Open to anything under the sun.</i>
-
-  <p align="center">
-    <a href="https://x.com/aaditya_003" alt="Let's connect on Twitter"><img href="#" src="https://raw.githubusercontent.com/jayehernandez/jayehernandez/3f5402efef9a0ae89211a6e04609558e862ca616/readme/twitter-fill.svg"></a>
-    <a href="mailto:aaditya.pyarla@gmail.com" alt="Contact me via email"><img href="#" src="https://raw.githubusercontent.com/jayehernandez/jayehernandez/3f5402efef9a0ae89211a6e04609558e862ca616/readme/mail-fill.svg"></a>
-    <a href="https://www.linkedin.com/in/aaditya-pyarla/" alt="Let's connect on Linkedin"><img href="#" src="https://raw.githubusercontent.com/jayehernandez/jayehernandez/3f5402efef9a0ae89211a6e04609558e862ca616/readme/linkedin-fill.svg"></a>
-  </p>
+  Made with ❤️ by <a href="https://github.com/parallaxx-dev">Aaditya Pyarla</a>
 </p>
-
-
-
-
-[youtube]: https://github.com/Aadityapyarla
-<div align="center">
-    Made with ❤️ by <a href="https://github.com/aadityapyarla1983024.com" target="_blank">Aaditya Pyarla</a>
-</div>
