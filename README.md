@@ -2,7 +2,7 @@
   <img src="banner.svg" width="100%" alt="Logos of Python, Java, C++, JavaScript, TypeScript, HTML, CSS, React, Next.js, Node.js, Express, Django, MySQL, Git, GitHub, npm, VS Code, Neovim, Docker, Kubernetes, AWS, Linux and Kali Linux above a contribution grid that spells Aaditya" />
 </p>
 
-# Hello World, I'm Aaditya 👋 - aka **Crazy Coder**
+# Hello World, I'm Aaditya 👋
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=D79921&width=500&lines=Student+and+Developer;Learning+System+Design+and+Next.js;Cybersecurity+enthusiast" alt="Student and developer, learning System Design and Next.js, cybersecurity enthusiast" />
@@ -55,9 +55,14 @@ for finding critical bugs, just a beginner though.
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=parallaxx-dev&theme=gruvbox_light" width="46%" alt="GitHub streak" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parallaxx-dev&theme=gruvbox&area=true&hide_border=true" width="52%" alt="Contribution graph" />
+  <img src="https://streak-stats.demolab.com/?user=parallaxx-dev&hide_border=true&background=0D1117&ring=2ECC71&fire=C9A644&currStreakLabel=C9A644&sideLabels=E6E6E6&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=808080" width="" alt="GitHub streak" />
 </p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parallaxx-dev&bg_color=0D1117&color=E6E6E6&line=2ECC71&point=C9A644&area=true&area_color=1b5e3c&hide_border=true" width="" alt="Contribution graph" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parallaxx-dev&layout=compact&bg_color=0D1117&color=E6E6E6&hide_border=true" width="" alt="Contribution graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=parallaxx-dev&show_icons=true&bg_color=0D1117&color=E6E6E6&hide_border=true&rank_icon=github" width="" alt="Contribution graph" />
+</p>
+  
 
 <p align="center">
   <picture>
