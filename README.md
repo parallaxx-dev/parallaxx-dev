@@ -2,13 +2,16 @@
   <img src="assets/banner.svg" width="100%" alt="Logos of Python, Java, C++, JavaScript, TypeScript, HTML, CSS, React, Next.js, Node.js, Express, Django, MySQL, Git, GitHub, npm, VS Code, Neovim, Docker, Kubernetes, AWS, Linux and Kali Linux above a contribution grid that spells Aaditya" />
 </p>
 
-# Hello World, I'm Aaditya 👋 - aka **Crazy Coder**
+# Hello World, I'm Aaditya 👋 - *always on coffee* ☕
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=D79921&width=500&lines=Student+and+Developer;Learning+System+Design+and+Next.js;Cybersecurity+enthusiast" alt="Student and developer, learning System Design and Next.js, cybersecurity enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&width=500&lines=Student+and+Developer;Learning+System+Design+and+Next.js" alt="Student and developer, learning System Design and Next.js" />
 </p>
 
-<img src="ezgif-8dc93f37d7ac95.gif" align="right" alt="GIF" width="300" />
+I'm a student and developer who likes turning ideas into working software.
+I build with JavaScript, TypeScript, React and Next.js, and I'm going deeper into
+system design to understand how real applications scale. I sharpen my problem
+solving on LeetCode, and I'm always up for a project where I can learn by shipping.
 
 - ✍ You can find my projects here
 - 🌱 I’m currently learning end-to-end systems architecture, System Design and Next.js
@@ -23,8 +26,6 @@
   <a href="https://www.linkedin.com/in/aaditya-pyarla/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://x.com/aaditya_003"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
-
-<br clear="right" />
 
 ---
 
@@ -43,25 +44,19 @@ I am also actively looking to work on new projects to strengthen my CV and GitHu
 
 ---
 
-### I am also a Cybersecurity enthusiast
-
-```plaintext
-I am learning security best practices and simple workflows
-for finding critical bugs, just a beginner though.
-```
-
----
-
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=parallaxx-dev&theme=gruvbox_light" width="46%" alt="GitHub streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parallaxx-dev&theme=gruvbox" width="52%" alt="Profile summary and contributions over the last year" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parallaxx-dev&theme=github_dark" width="100%" alt="Profile summary and contributions over the last year" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parallaxx-dev&theme=gruvbox" width="49%" alt="Top languages by repository" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parallaxx-dev&theme=gruvbox" width="49%" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=parallaxx-dev&theme=transparent&hide_border=true&background=0D111700&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=E6EDF3&sideLabels=8B949E&sideNums=E6EDF3&dates=6E7681" width="80%" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parallaxx-dev&theme=github_dark" width="49%" alt="Top languages by repository" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parallaxx-dev&theme=github_dark" width="49%" alt="GitHub stats" />
 </p>
 
 <p align="center">
