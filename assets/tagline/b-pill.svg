@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" role="img" aria-label="Turning coffee into commits">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#3B5BFF"/></linearGradient>
+    <linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0.14"/><stop offset="1" stop-color="#3B5BFF" stop-opacity="0.14"/></linearGradient>
+  </defs>
+  <rect x="150" y="12" width="600" height="66" rx="33" fill="url(#f)" stroke="url(#g)" stroke-width="2.5"/>
+  <text x="450" y="55" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="1.5" fill="#38BDF8">TURNING COFFEE INTO COMMITS</text>
+</svg>

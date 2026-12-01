@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="git commit -m Turning coffee into commits">
+  <rect x="60" y="8" width="780" height="94" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <circle cx="85" cy="28" r="6" fill="#FF5F56"/><circle cx="107" cy="28" r="6" fill="#FFBD2E"/><circle cx="129" cy="28" r="6" fill="#27C93F"/>
+  <text x="90" y="78" font-family="'Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="26" fill="#8B949E">$ <tspan fill="#38BDF8">git commit</tspan> <tspan fill="#2DD4BF">-m</tspan> <tspan fill="#E6EDF3" font-weight="700">"Turning coffee into commits"</tspan></text>
+</svg>

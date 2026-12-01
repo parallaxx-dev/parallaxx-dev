@@ -2,24 +2,36 @@
   <img src="assets/banner.svg" width="100%" alt="Logos of Python, Java, C++, JavaScript, TypeScript, HTML, CSS, React, Next.js, Node.js, Express, Django, MySQL, Git, GitHub, npm, VS Code, Neovim, Docker, Kubernetes, AWS, Linux and Kali Linux above a contribution grid that spells Aaditya" />
 </p>
 
-# Hello World, I'm Aaditya 👋 - *always on coffee* ☕
+# Hello World, I'm Aaditya 👋
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&width=500&lines=Student+and+Developer;Learning+System+Design+and+Next.js" alt="Student and developer, learning System Design and Next.js" />
+<p align="center">
+  <img src="assets/tagline/a-gradient.svg" width="700" alt="Turning coffee into commits" />
 </p>
 
-I'm a student and developer who likes turning ideas into working software.
-I build with JavaScript, TypeScript, React and Next.js, and I'm going deeper into
-system design to understand how real applications scale. I sharpen my problem
-solving on LeetCode, and I'm always up for a project where I can learn by shipping.
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=38BDF8&width=700&height=45&vCenter=true&repeat=true&lines=%24+Student+%26+Developer_;%24+Building+with+Next.js+%2B+TypeScript_;%24+Learning+System+Design_;%24+Solving+problems+on+LeetCode_;%24+Turning+coffee+into+commits+%E2%98%95_" alt="Terminal-style typing animation: student and developer, building with Next.js and TypeScript, learning system design, solving problems on LeetCode, turning coffee into commits" />
+</p>
 
-- ✍ You can find my projects here
-- 🌱 I’m currently learning end-to-end systems architecture, System Design and Next.js
-- 👯 I would love to collaborate on a project
-- 💬 Ask me about JavaScript... anything
-- ⚡ Fun fact: I speak 4 languages (English, Telugu, Hindi, Marathi)
+I'm a **student and developer** who likes turning ideas into working software.
+I build with **JavaScript, TypeScript, React and Next.js**, and I'm going deeper into
+**system design** to understand how real applications scale.
 
-### Let's have a talk, I'm very open:
+---
+
+### 🧭 At a glance
+
+| | |
+|---|---|
+| 🌱 **Learning** | System Design, end-to-end architecture, Next.js |
+| 🧩 **Practising** | Problem solving on LeetCode |
+| 🔭 **Looking for** | New projects to collaborate on and build my portfolio |
+| 💬 **Ask me about** | JavaScript, anything |
+| 🗣️ **Languages I speak** | English, Telugu, Hindi, Marathi |
+| 📂 **My work** | [Browse my repositories](https://github.com/parallaxx-dev?tab=repositories) |
+
+---
+
+### 📬 Let's talk, I'm very open
 
 <p>
   <a href="mailto:aaditya.pyarla@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
@@ -29,14 +41,7 @@ solving on LeetCode, and I'm always up for a project where I can learn by shippi
 
 ---
 
-### Current Situation 😁
-
-```plaintext
-Learning System Design and Next.js along with grinding questions on Leetcode.
-I am also actively looking to work on new projects to strengthen my CV and GitHub.
-```
-
-### Languages and Tools
+### 🛠️ Languages and Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,react,nextjs,nodejs,express,django,mysql,git,vscode,neovim,docker,kubernetes,aws,kali&perline=9" alt="C++, Java, Python, JavaScript, TypeScript, React, Next.js, Node.js, Express, Django, MySQL, Git, VS Code, Neovim, Docker, Kubernetes, AWS, Kali Linux" />
@@ -44,7 +49,7 @@ I am also actively looking to work on new projects to strengthen my CV and GitHu
 
 ---
 
-### GitHub Activity
+### 📈 GitHub Activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parallaxx-dev&theme=github_dark" width="100%" alt="Profile summary and contributions over the last year" />
